@@ -40,7 +40,12 @@ Mithilfe unserer App dokumentieren wir Deine Stimmung und passen Deine Umgebung 
 ## <a name="Projektplanung"></a> 1.4 Projektplanung
 ### Meilensteine
 ### Arbeitsaufteilung
-### Team-Collaboration
+Anna: Smartwatch  
+Doreen: Alexa  
+Elisabeth: Android  
+Jens: Arduino  
+Miriam: Sensoren  
+
 ## <a name="Technologie"></a> 1.5 Technologie-Planung
 ### Mobile Plattform
 Android Entwicklung  
