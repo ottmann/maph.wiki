@@ -1,3 +1,4 @@
+## Inhaltsverzeichnis
 [1.1 Projektidee](#Projektidee)
 
 [1.2 Personas](#Personas)
@@ -12,6 +13,8 @@
 ## <a name="Projektidee"></a> 1.1 Projektidee
 ### App-Store-Beschreibung
 ### Vision-Statement
+### Konzept
+
 
 ## <a name="Personas"></a> 1.2 Personas (AnwenderInnen)
 ## <a name="Anwendungsszenario"></a> 1.3 Anwendungsszenario
