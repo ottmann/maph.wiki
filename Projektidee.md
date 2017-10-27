@@ -42,5 +42,16 @@ Mithilfe unserer App dokumentieren wir Deine Stimmung und passen Deine Umgebung 
 ### Arbeitsaufteilung
 ### Team-Collaboration
 ## <a name="Technologie"></a> 1.5 Technologie-Planung
-### mobile Plattform
+### Mobile Plattform
+Android Entwicklung  
+Arduino  
+Alexa
 ### Hardware, Sensoren
+- Smartwatch (Samsung Gear)
+- Arduino (mit Bluetooth)
+- Alexa
+- Lichtsensor
+- Luftsensor
+- LED
+- Display
+- Pulssensor
