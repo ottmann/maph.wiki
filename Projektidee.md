@@ -14,15 +14,15 @@
 ### App-Store-Beschreibung
 ### Vision-Statement
 ### Konzept
-
+![Konzept](MAPH_Konzept.png)
 
 ## <a name="Personas"></a> 1.2 Personas (AnwenderInnen)
 ## <a name="Anwendungsszenario"></a> 1.3 Anwendungsszenario
-### Story-Board 
+### Story-Board
 ## <a name="Projektplanung"></a> 1.4 Projektplanung
 ### Meilensteine
 ### Arbeitsaufteilung
-### Team-Collaboration 
+### Team-Collaboration
 ## <a name="Technologie"></a> 1.5 Technologie-Planung
 ### mobile Plattform
 ### Hardware, Sensoren
