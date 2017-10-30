@@ -14,7 +14,7 @@
 ### App-Store-Beschreibung
 Unsere App wurde entwickelt um die Depressionstherapie zu unterstützen. Du bist interessiert an Deinem Verhalten und wie Du deine Stimmung am besten aufhellen kannst. Dann bist Du hier richtig.
 
-Täglich beantwortest Du Fragen zu Deinem Wohlbefinden schnell und einfach über passende Bilder. Zusätzlich dokumentieren wir über deine Smartwatch dein Stresslevel und deine Schlafphasen, damit können wir über den zeitlichen Verlauf deine Daten Dir in einer Auswertung visualisieren, die Du dann auch mit Psychotherapeuten besprechen kannst.
+Deine Stimmung kannst du regelmäßig durch moderne Assoziationverfahren dokumentieren und zusätzlich verfolgen wir über deine Smartwatch dein Stresslevel und deine Schlafphasen, damit wir dir deine Daten in aussagekräftigen Visualisierungen darstellen können, die Du dann auch mit Psychotherapeuten besprechen kannst.
 
 Mithilfe unserer App dokumentieren wir Deine Stimmung und passen Deine Umgebung perfekt auf Dich an. Über unsere Sensoren erkennen wir die Lichtverhältnisse und die Luftqualität im Raum und können deine Umgebung verbessern. Im Zusammenspiel mit Alexa kann unsere App immer die Musik abspielen, die gerade zu Dir passt und wenn unsere App feststellt, dass mehr frische Luft gut für dich wäre, dann kann Alexa dir dies auf direktestem Weg mitteilen. Auch die Lichtstimmung ist natürlich wichtig. Hier passen wir den Raum für Dich zu jeder Tages- und Nachtzeit an. Solltest Du mal wieder schwer aus dem Bett kommen, können wir Dir mit Licht, Musik und Alexas motivierenden Worten beim Aufstehen helfen.
 
@@ -31,10 +31,25 @@ Mithilfe unserer App dokumentieren wir Deine Stimmung und passen Deine Umgebung 
 
 
 ### Vision-Statement
+#### Für wen?
+Patienten & Besorgte mit Depression bzw. der Befürchtung vor depressiven Phasen
+#### Was bauen wir?
+App in Verbindung mit einer Smart-Home-Umgebung & einer Smartwatch bzw. einem Fitnessarmband
+#### Wozu?
+- Verbesserung der Stimmung
+- Schaltung einer positiven Atmosphäre im Heimbereich
+- Dokumentation der Verfassung der Person
+#### Im Gegensatz zu ...bietet der Service / Produkt ...?
+- ganzheitliche Lösung für Zuhause & unterwegs
+- Vorteile & Akzeptanz bestehender Produkte wird genutzt & sinnvoll kombiniert
+
+
 ### Konzept
 ![Konzept](MAPH_Konzept.png)
 
 ## <a name="Personas"></a> 1.2 Personas (AnwenderInnen)
+![Persona](persona.png)
+
 ## <a name="Anwendungsszenario"></a> 1.3 Anwendungsszenario
 ### Story-Board
 ## <a name="Projektplanung"></a> 1.4 Projektplanung
