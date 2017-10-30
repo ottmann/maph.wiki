@@ -21,4 +21,6 @@ Kommunikation der Komponenten
 - echo as a Bluetooth speaker: [Amazon Echo Voice Notifications](https://community.smartthings.com/t/amazon-echo-does-voice-notifications/34008)  
 - [Sample App for Alexa Voice Library](https://play.google.com/store/apps/details?id=com.willblaschko.android.alexavoicelibrary&hl=en)  
 - askAlexa
+- https://www.openhab.org/
+- tp-link Smart Wi-Fi Plug
 ## <a name="Technologie"></a> 2.4 Technologie: Funktionsfähigkeit der Komponenten, „Hello-World“
