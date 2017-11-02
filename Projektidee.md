@@ -52,6 +52,10 @@ App in Verbindung mit einer Smart-Home-Umgebung & einer Smartwatch bzw. einem Fi
 
 ## <a name="Anwendungsszenario"></a> 1.3 Anwendungsszenario
 ### Story-Board
+![StoryBoard1](storyboard_1.png)
+
+![StoryBoard2](storyboard_2.png)
+![StoryBoard3](storyboard_3.png)
 ## <a name="Projektplanung"></a> 1.4 Projektplanung
 ### Meilensteine
 ### Arbeitsaufteilung
