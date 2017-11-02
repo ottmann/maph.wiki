@@ -54,7 +54,7 @@ App in Verbindung mit einer Smart-Home-Umgebung & einer Smartwatch bzw. einem Fi
 ### Story-Board
 #### Ausgangssituation
 ![StoryBoard1](Storyboard_Ausgangssituation.png)
-Herr Mustermann hat einen schlechten Start in den Start, da er mal wieder verschlafen hat. Daher muss das Frühstück ausfallen und er kommt gestresst auf der Arbeit an. Durch den schlechten Schlaf, kann er sich nicht sehr gut konzentrieren und kommt dadurch in Verzug mit seinen Aufgaben. Durch den Stress auf der Arbeit muss er Überstunden machen und hat somit keine Zeit für Sport. Auch auf Gesellschaft hat er keine Lust, da der Tag für ihn frustrierend war. Zur Ruhe kommt er zu Hause jedoch auch nicht wirklich, was zu Folge hat, dass er nicht einschlafen kann, da er nicht abschalten kann und zu viele Gedanken im Kopf hat.
+Herr Mustermann hat einen schlechten Start in den Start, da er mal wieder verschlafen hat. Daher muss das Frühstück ausfallen und er kommt gestresst auf der Arbeit an. Durch den schlechten Schlaf kann er sich nicht sehr gut konzentrieren und kommt dadurch in Verzug mit seinen Aufgaben. Der Stress auf der Arbeit hat zur Folge, dass er Überstunden machen muss und hat somit keine Zeit für Sport. Auch auf Gesellschaft hat er keine Lust, da der Tag für ihn frustrierend war. Zur Ruhe kommt er zu Hause jedoch auch nicht wirklich, was zu Folge hat, dass er nicht einschlafen kann, da er nicht abschalten kann und zu viele Gedanken im Kopf hat.
 
 #### Der Tag mit unserem Produkt 
 ![StoryBoard2](Storyboard_AppIdee01.png)
