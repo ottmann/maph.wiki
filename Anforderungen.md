@@ -7,6 +7,8 @@
 
 [2.4 Technologie: Funktionsfähigkeit der Komponenten, „Hello-World“](#Technologie)
 
+## <a name="Anforderungen"></a> 2.1 Anforderungen (priorisierte, bewertete User Stories, Abnahmekriterium) 
+
 | Story ID  | Als ... | will ich ...  | um ... | Story Points  | Prio | Abnahmekriterien  | Status |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1  | Nutzer  | mich anmelden können | die Anwendung nutzen zu können  | 5  | 1  | Ich kann mich bei einer Anmeldemaske einloggen | nicht verifiziert  |
@@ -19,8 +21,6 @@
 | 8  | Nutzer  | immer die passende Beleuchtung in meinem Raum haben | mich zuhause wohl zu fühlen  | 13  | 1  | Die Phillips Hue Leuchte passt sich meiner Stimmung an. | nicht verifiziert  |
 | 9  | Nutzer  | unerwünschte Funktionen deaktivieren können  | das System an meine Bedürfnisse/Wünsche anpassen zu können  | 8 | 5  | Ich kann nervige Push-Notifications deaktivieren. | nicht verifiziert  |
 | 10 | Nutzer  | dass sich das System in meinen Alltag integriert | möglichst wenig Mehraufwand durch die Nutzung zu haben  | 20  | 1  | Mein Tagesablauf wird nicht schwerwiegend gestört. | nicht verifiziert  |
-
-## <a name="Anforderungen"></a> 2.1 Anforderungen (priorisierte, bewertete User Stories, Abnahmekriterium) 
   
 ## <a name="Risikobetrachtung"></a> 2.2 Risikobetrachtung aus Anwendersicht
 Uhr liefert falsche Werte, weil falsch umgebunden --> kann das System damit umgehen/Fehler erkennen  
