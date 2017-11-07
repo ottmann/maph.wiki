@@ -7,9 +7,21 @@
 
 [2.4 Technologie: Funktionsfähigkeit der Komponenten, „Hello-World“](#Technologie)
 
+| Story ID  | Als ... | will ich ...  | um ... | Story Points  | Prio | Abnahmekriterien  | Status |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1  | Nutzer  | mich anmelden können | die Anwendung nutzen zu können  | 5  | 1  | Ich kann mich bei einer Anmeldemaske einloggen | nicht verifiziert  |
+| 2  | Nutzer  | meine Stimmung dokumentieren | meinen Gesamtzustand verfolgen zu können  | 13  | 1  | Es gibt eine Visualisierung meiner Daten. | nicht verifiziert  |
+| 3  | Nutzer  | meine Vitaldaten dokumentieren | meinen Gesundheitszustand verfolgen zu können  | 20  | 1  | Es gibt eine Visualisierung meiner Daten. | nicht verifiziert  |
+| 4  | Nutzer  | vorhandene Geräte für die App nutzen | nicht neue Geräte anschaffen zu müssen  | 40  | 5  | Es können eine Philips Hue, eine Samsung Smart Gear und ein Arduino verwendet werden.   | nicht verifiziert  |
+| 5  | Nutzer  | eigene Playlists anlegen | meinem Geschmack entsprechende Musik gespielt zu bekommen  | 13  | 4  | Mir wird zu meinem Geschmack passende Musik vorgespielt. | nicht verifiziert  |
+| 6  | Nutzer  | mein System per Plug&Play initialisieren können | möglichst wenig Installationsaufwand zu haben  | 40  | 5  | Die Installation/Initialisierung der Gerät ist einfach und in weniger als 10 Minuten zu erledigen. | nicht verifiziert  |
+| 7  | Nutzer  | in der passenden Schlafphase geweckt werden | ausgeschlafen in den Tag starten zu können  | 20 | 1  | Der Wecker klingelt in einer Leichtschlafphase.   | nicht verifiziert  |
+| 8  | Nutzer  | immer die passende Beleuchtung in meinem Raum haben | mich zuhause wohl zu fühlen  | 13  | 1  | Die Phillips Hue Leuchte passt sich meiner Stimmung an. | nicht verifiziert  |
+| 9  | Nutzer  | unerwünschte Funktionen deaktivieren können  | das System an meine Bedürfnisse/Wünsche anpassen zu können  | 8 | 5  | Ich kann nervige Push-Notifications deaktivieren. | nicht verifiziert  |
+| 10 | Nutzer  | dass sich das System in meinen Alltag integriert | möglichst wenig Mehraufwand durch die Nutzung zu haben  | 20  | 1  | Mein Tagesablauf wird nicht schwerwiegend gestört. | nicht verifiziert  |
 
 ## <a name="Anforderungen"></a> 2.1 Anforderungen (priorisierte, bewertete User Stories, Abnahmekriterium) 
-5-6 User Stories  
+  
 ## <a name="Risikobetrachtung"></a> 2.2 Risikobetrachtung aus Anwendersicht
 Uhr liefert falsche Werte, weil falsch umgebunden --> kann das System damit umgehen/Fehler erkennen  
 Was können wir tun damit der Nutzer kein Risiko hat  
