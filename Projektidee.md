@@ -59,8 +59,11 @@ Herr Mustermann hat einen schlechten Start in den Start, da er mal wieder versch
 #### Der Tag mit unserem Produkt 
 ![StoryBoard2](Storyboard_AppIdee01.png)
 
+Durch unser Produkt startet Max Mustermann bereits besser gelaunt in den Tag, da der Alarm ihn in einer Leichtschlafphase weckt und die Zimmerlampe über eine Sonnenaufgangssimulation eine positive Atmosphäre in dem Schlafzimmer schafft. Das pünktliche und motivierte Aufstehen hat die Folge, dass Herr Mustermann in Ruhe frühstücken kann und somit einen entspannten Start in den Tag hat. Zusätzlich wird durch eine gezielte Auswahl an Musik die Laune und Motivation gestärkt. Dies zahlt sich für Herrn Mustermann vor allem im Büro aus, da er gut gelaunt und motiviert zeitnah seine Aufgaben erledigt und motiviert den Arbeitstag absolviert. Die Mittagspause kann daher genossen werden und besteht das Interesse an menschlicher Interaktion, welche unter anderem zur Festigung der Stimmung beiträgt. Im Verlauf des Tages wird Herr Mustermann in zeitlichen Intervallen über seine persönliche Stimmung befragt. Hierdurch kann der Anflug einer schlechten Laune oder Stress erkannt werden und durch unser Produkt entsprechende Gegenmaßnahmen eingeleitet werden, die Herrn Mustermann bei dem Umgang mit der schweren Situation helfen und ihn dabei unterstützen seine gute Laune und Motivation aufrechtzuerhalten. 
 
 ![StoryBoard3](Storyboard_AppIdee02.png)
+Zusätzlich zu der besseren Laune ist der Tag für Herr Mustermann produktiver und motivierender. Dies wird ihm auch durch positives Feedback gezeigt. Max Mustermann verlässt also gut gelaunt das Büro und nutzt den Abend für sportliche Aktivitäten und Treffen mit seinem Freundeskreis. Auch hierbei ist die App stets der Begleiter von Hr. Mustermann und weiß, wie sie ihn unterstützen kann. 
+
 ## <a name="Projektplanung"></a> 1.4 Projektplanung
 ### Meilensteine
 ### Arbeitsaufteilung
