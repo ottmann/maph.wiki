@@ -35,4 +35,13 @@ Kommunikation der Komponenten
 - askAlexa
 - https://www.openhab.org/
 - tp-link Smart Wi-Fi Plug
+
+### Script
+User: Alexa, öffne Happy Home.
+Alexa: Hi schön, dass du zuhause bist. Wie geht es dir heute?
+User: Nicht so gut. 
+Alexa: Ok, dann lass mich dein Zuhause perfekt für dich einrichten, damit du dich wohl fühlen kannst.
+User: Danke Alexa
+
+
 ## <a name="Technologie"></a> 2.4 Technologie: Funktionsfähigkeit der Komponenten, „Hello-World“
