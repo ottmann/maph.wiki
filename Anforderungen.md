@@ -43,5 +43,7 @@ User: Nicht so gut.
 Alexa: Ok, dann lass mich dein Zuhause perfekt für dich einrichten, damit du dich wohl fühlen kannst.
 User: Danke Alexa
 
+### Samsung Gear Fit 2
+- Smartwatch, die viele praktische Eigenschaften in einem kompakten Gerät vereint. Integrierter Schrittzähler, Puls-, Distanz- und Geschwindigkeitsmesser, optische Herzfrequenzmessung,  
 
 ## <a name="Technologie"></a> 2.4 Technologie: Funktionsfähigkeit der Komponenten, „Hello-World“
