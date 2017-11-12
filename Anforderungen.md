@@ -44,7 +44,7 @@ Alexa: Ok, dann lass mich dein Zuhause perfekt für dich einrichten, damit du di
 User: Danke Alexa
 
 ### Samsung Gear Fit 2
-- Smartwatch, die viele praktische Eigenschaften in einem kompakten Gerät vereint. Integrierter Schrittzähler, Puls-, Distanz- und Geschwindigkeitsmesser, optische Herzfrequenzmessung,  
+- Smartwatch, die viele praktische Eigenschaften in einem kompakten Gerät vereint. Integrierter Schrittzähler, Puls-, Distanz- und Geschwindigkeitsmesser, optische Herzfrequenzmessung.
 ### Samsung Health
 - Samsung Health bietet Kernfunktionen, damit Ihr Körper fit bleibt. Ihre täglichen Aktivitäten und Gewohnheiten werden für eine erfolgreiche Ernährung und einen fitten Lebenssiel aufgenommen und analysiert.
 ### Samsung Health SDK
@@ -56,6 +56,7 @@ User: Danke Alexa
 - Android Version - 6.0, Marshmelow, API 23
 - App - Schrittzähler
 - Datenquelle - Samsung Health
-- Sensor - Fitnesstracker, Samsung Gear Fit 2  
+- Sensor - Fitnesstracker, Samsung Gear Fit 2
+- Ergebnisse:  
 
 ![Schrittzähler](S_Health.jpg)
