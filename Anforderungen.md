@@ -45,7 +45,7 @@ User: Danke Alexa
 
 ### Samsung Gear Fit 2
 - Smartwatch, die viele praktische Eigenschaften in einem kompakten Gerät vereint. Integrierter Schrittzähler, Puls-, Distanz- und Geschwindigkeitsmesser, optische Herzfrequenzmessung.
-![Samsung Gear Fit 2](samsung gear.jpg)
+![Samsung Gear Fit 2](gear.jpg)
 ### Samsung Health
 - Samsung Health bietet Kernfunktionen, damit Ihr Körper fit bleibt. Ihre täglichen Aktivitäten und Gewohnheiten werden für eine erfolgreiche Ernährung und einen fitten Lebenssiel aufgenommen und analysiert.
 ### Samsung Health SDK
