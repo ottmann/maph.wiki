@@ -57,4 +57,5 @@ User: Danke Alexa
 - App - Schrittzähler
 - Datenquelle - Samsung Health
 - Sensor - Fitnesstracker, Samsung Gear Fit 2  
+
 ![Schrittzähler](S_Health.jpg)
