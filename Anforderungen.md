@@ -54,7 +54,7 @@ User: Danke Alexa
 ## <a name="Technologie"></a> 2.4 Technologie: Funktionsfähigkeit der Komponenten, „Hello-World“
 ### Samsung Gear Fit 2
 - Endgerät - Samsung Galaxy S6
-- Android Version - 6.0, Marshmelow, API 23
+- Android Version - 6.0, Marshmallow, API 23
 - App - Schrittzähler
 - Datenquelle - Samsung Health
 - Sensor - Fitnesstracker, Samsung Gear Fit 2
