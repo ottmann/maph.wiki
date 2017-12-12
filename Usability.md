@@ -1,0 +1,42 @@
+Usability test script   
+© 2010 Steve Krug
+
+TODO: App, Alexa, Samsung Gear und Phillips Hue start bereit haben
+
+Hi.... Wir sind Gruppe 4 und machen heute den Usabillity Test mit dir. Wir möchten dir gerne unser Produkt bis jetzt zeigen und Feedback einholen ob alles gut funktioniert.   
+
+Wichtig ist hier, dass nicht du getestet wirst sondern unser Produkt, es gibt keine falschen und richtigen Antworten und du kannst keine Fehler machen.  
+
+Wir würden dich bitten, dass du laut denkst. Also, dass du während du dir unsere Funktionalitäten anschaust laut sagst was dir durch den Kopf geht. Je mehr dir einfällt, desto besser hilfst du uns. Bitte sei so ehrlich wie es geht.   
+
+Wenn du Fragen hast stell sie gerne. Evtl. können wir dir nicht gleich eine Antwort geben, weil wir sehen wollen wie du mit den Produkten alleine zurechtkommst. Und wir können zu jeder Zeit eine Pause machen.
+Deine Aussagen werden wir nebenbei dokumentieren.
+
+Irgendwelche Fragen?  
+
+   
+APP ÜBERBLICK  
+
+Als erstes wäre es toll wenn du uns sagen könntest was dir als erstes auffällt wenn du dir die App anschaust.   
+•	Was gefällt dir und Was nicht?  
+•	Was glaubst du kannst du mit der App machen?  
+•	Schau dich kurz in den Funktionalitäten um?  
+  
+(ca. 3 Minuten durchschauen lassen)  
+
+AUFGABEN  
+Jetzt kommen ein paar spezifischen Aufgaben. Bitte wieder laut denken  
+1.	Melde dich in der App an  
+2.	Nimm die Samsung Gear in Betrieb und kopple sie mit der App  
+3.	Finde heraus welche Werte die Gear gemessen hat  
+4.	Mache den Stimmungstest mit der App  
+5.	Finde heraus wie der zeitliche Verlauf deiner Stimmung war  
+6.	Finde heraus wie viel Grad es im Moment hat  
+7.	Ändere das Lichtverhältnis der Phillips Hue Lampe  
+8.	Öffne die „Meine Stimmung“ App und mache den Stimmungstest mit Alexa  
+
+ABSCHLUSS  
+Hast du noch Fragen?  
+Wenn nein: dann bitte den Fragebogen ausfüllen  
+
+
