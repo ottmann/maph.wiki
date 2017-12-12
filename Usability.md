@@ -1,4 +1,29 @@
-Usability test script   
+# Funktionalitäten
+
+## App
+* Stmmungseingabe
+* Visualisierungen (Sensordaten, Geardaten, Stimmungsdaten)
+* Geräte Kopplung (Hue, Gear, Alexa, Sensoren)
+* Alarm Einstellung
+* Musik Abspielen über Echo Dot
+* Steuerung von Hue Lichtverhältnissen
+
+## Alexa
+* Depressionsabfrage
+* Depressionswahrscheinlichkeit ausgeben lassen
+* Musik abspielen
+
+## Senoren
+* Senorendaten erfassen
+* Sensorendaten verschicken
+
+## Gear
+* Vitaldaten erfassen
+
+## Philips Hue
+* verschiedene Lichtstimmungen anzeigen
+
+# Usability test script   
 © 2010 Steve Krug
 
 TODO: App, Alexa, Samsung Gear und Phillips Hue start bereit haben
