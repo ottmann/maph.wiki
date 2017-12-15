@@ -37,7 +37,7 @@ Nach deutschem Datenschutzrecht zählen Gesundheitsdaten zu den personenbezogene
 - Bundesdatenschutzgesetz (BDSG)
 
 Nach § 9 BDSG ist die verantwortliche Stelle (App-Hersteller) dazu verpflichtet, entsprechende Maßnahmen zu treffen, die die Sicherheit der Daten gewährleisten. Diese werden bei sensiblen Daten, wie Gesundheitsdaten, einem besonders hohen Maßstab unterliegen. Nach §§ 43, 44 BDSG sind unrechtmäßige Datenverarbeitungen nach BDSG zu sanktionieren.   Mit der Datenschutz-Grundverordnung steigen die Sanktionen für Verstöße gegen Datenschutz.
-   
+Quelle: https://brands-consulting.eu/externer-datenschutzbeauftragter-datenschutz-bei-medizin-und-gesundheits-apps#Rechtsgrundlagen 
 
 ## <a name="Vitaldaten"></a> 3.4 Machine Learning oder mobile App Analytics
 
