@@ -9,6 +9,15 @@
 
 
 ## <a name="Vitaldaten"></a> 3.1 Vitaldaten-Sensorik, Umgebungssensorik
+Samsung Android SDK
+Samsung Health Android SDK - Data API Reference
+Dokumentation:
+http://img-developer.samsung.com/onlinedocs/health/android/data/index.html
+
+Samsung Health Tracker
+Programming Guide und Dokumentation:
+https://devicebase.net/products/638/samsung-s-health-app-programming-guide.pdf
+
 ## <a name="Interfaces"></a> 3.2 Interfaces: z.B. VR, Sprachsteuerung, Pencil, Touch, Gesten
 
 ### Fragebogen Depressionstest
