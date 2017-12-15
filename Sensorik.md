@@ -26,9 +26,18 @@
 - Es werden einige Sekunden vor und nach dem Schlüsselwort und Kommando mit zu den Servern gesendet
 
 ### Samsung Gear Fit2
-Entscheidend bei dem Einsatz von Medizin- oder Gesundheits-Apps ist die Beachtung datenschutzrechtlicher Reglementarien. Sofern ein App-Hersteller in Deutschland personenbezogenen Daten erhebt oder diese verwendet, hat dieser sich im Regelfall nach den Vorgaben des deutschen Datenschutzrechts und Telemediensrechts zu richten. Ab 2018 gilt natürlich auch die Europäische Datenschutz-Grundverordnung (DS-GVO).
+
+Erfasst, gespeichert und bearbeitet werden personenbezogene, sensible Daten.
 
 Nach deutschem Datenschutzrecht zählen Gesundheitsdaten zu den personenbezogenen Daten (§ 3 BDSG), welche nur durch eine andere spezielle Reglung oder die Zustimmung des Betroffenen erhoben, verarbeitet und genutzt werden können (§ 4 BDSG). Gesundheitsdaten werden als äußerst sensibel eingestuft, weil diese den Gesundheitszustand und die Gewohnheiten des Betroffenen betreffen (z.B. Raucher oder Nichtraucher, Ernährungsgewohnheiten). Aus diesem Grund sind diese neben dem Bundesdatenschutzgesetz auch durch spezielle Regelungen geschützt:
+
+- E-Health Gesetz (Gesetz über sichere Digitale Kommunikation im Gesundheitswesen)
+- IT-Sicherheitsgesetz
+- Ab 2018 gilt natürlich auch die Europäische Datenschutz-Grundverordnung (DS-GVO)
+- Bundesdatenschutzgesetz (BDSG)
+
+Nach § 9 BDSG ist die verantwortliche Stelle (App-Hersteller) dazu verpflichtet, entsprechende Maßnahmen zu treffen, die die Sicherheit der Daten gewährleisten. Diese werden bei sensiblen Daten, wie Gesundheitsdaten, einem besonders hohen Maßstab unterliegen. Nach §§ 43, 44 BDSG sind unrechtmäßige Datenverarbeitungen nach BDSG zu sanktionieren.   Mit der Datenschutz-Grundverordnung steigen die Sanktionen für Verstöße gegen Datenschutz.
+   
 
 ## <a name="Vitaldaten"></a> 3.4 Machine Learning oder mobile App Analytics
 
