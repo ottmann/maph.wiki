@@ -10,8 +10,11 @@
 
 ## <a name="Vitaldaten"></a> 3.1 Vitaldaten-Sensorik, Umgebungssensorik
 Samsung Android SDK
+
 - Erlaubt Datenaustausch zwischen Partner-App (eigeger App) und Samsung Health
-![process](process.png)
+Process:
+
+![process](process.jpg)
  
 
 Samsung Health Android SDK - Data API Reference
