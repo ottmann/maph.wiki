@@ -10,12 +10,15 @@
 
 ## <a name="Vitaldaten"></a> 3.1 Vitaldaten-Sensorik, Umgebungssensorik
 Samsung Android SDK
-- Erlaubt Datenaustausch zwischen eigeger App und Samsung Health Plattform
+- Erlaubt Datenaustausch zwischen Partner-App (eigeger App) und Samsung Health
+![process](process.png)
+ 
+
 Samsung Health Android SDK - Data API Reference
 Dokumentation:
 http://img-developer.samsung.com/onlinedocs/health/android/data/index.html
 
-Samsung Health Tracker
+- Samsung Health Tracker
 Programming Guide und Dokumentation:
 https://devicebase.net/products/638/samsung-s-health-app-programming-guide.pdf
 
@@ -49,7 +52,9 @@ Nach deutschem Datenschutzrecht zählen Gesundheitsdaten zu den personenbezogene
 Nach § 9 BDSG ist die verantwortliche Stelle (App-Hersteller) dazu verpflichtet, entsprechende Maßnahmen zu treffen, die die Sicherheit der Daten gewährleisten. Diese werden bei sensiblen Daten, wie Gesundheitsdaten, einem besonders hohen Maßstab unterliegen. Nach §§ 43, 44 BDSG sind unrechtmäßige Datenverarbeitungen nach BDSG zu sanktionieren.   Mit der Datenschutz-Grundverordnung steigen die Sanktionen für Verstöße gegen Datenschutz.
 Quelle: https://brands-consulting.eu/externer-datenschutzbeauftragter-datenschutz-bei-medizin-und-gesundheits-apps#Rechtsgrundlagen 
 
-- Datenzugriff und weitere Datenverarbeitung erfolgen nur über die entsprechende Bestimmung durch den Benutzer 
+- Datenzugriff und weitere Datenverarbeitung erfolgen nur über die entsprechende Bestimmung durch den Benutzer:
+![Permission](Permission.jpg)
+
 
 ## <a name="Vitaldaten"></a> 3.4 Machine Learning oder mobile App Analytics
 
