@@ -21,9 +21,8 @@ Samsung Android SDK
 Dokumentation:
 http://img-developer.samsung.com/onlinedocs/health/android/data/index.html
 
-- Health Data Framework:
-  Health Data Store
-  Health Data Type
+- Architecture of Health Data Framework
+![framework](framework.png)
  
 	
 
