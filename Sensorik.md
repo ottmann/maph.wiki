@@ -22,13 +22,9 @@ Dokumentation:
 http://img-developer.samsung.com/onlinedocs/health/android/data/index.html
 
 - Health Data Framework:
-    *Health Data Store
-        **Handling the connection to Samsung Health.
-        **Inserting, reading, updating, deleting health data.
-        **Based on unified units. See API Reference’s descriptions for each data type.
-
-    *Health Data Type
-        **Platform-defined and custom data type.
+  Health Data Store
+  Health Data Type
+ 
 	
 
 - Samsung Health Service
