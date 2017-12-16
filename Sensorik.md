@@ -12,16 +12,20 @@
 Samsung Android SDK
 
 - Erlaubt Datenaustausch zwischen Partner-App (eigeger App) und Samsung Health
-Process:
+
 
 ![process](process.jpg)
  
 
-Samsung Health Android SDK - Data API Reference
+- Samsung Health Android SDK - Data API Reference
 Dokumentation:
 http://img-developer.samsung.com/onlinedocs/health/android/data/index.html
 
-- Samsung Health Tracker
+- Health Data Framework
+	--Features
+	---
+
+- Samsung Health Service
 Programming Guide und Dokumentation:
 https://devicebase.net/products/638/samsung-s-health-app-programming-guide.pdf
 
