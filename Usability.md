@@ -1,5 +1,9 @@
 # Funktionalitäten
 
+## Ziel
+
+Aufdecken von Usability Problemen in der App, der Samsung Gear, der Sensoren, der Hue und Alexa ist sowie deren Zusammenspiel.
+
 ## App
 * Stmmungseingabe
 * Visualisierungen (Sensordaten, Geardaten, Stimmungsdaten)
