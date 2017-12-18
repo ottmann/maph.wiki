@@ -72,12 +72,12 @@ Wenn nein: dann bitte den Fragebogen ausfüllen
 
 ## Ergebnis
 
-Die Skala geht von von 1-5 wobei:
+Die Skala geht von 1-5 wobei:
 
-* 1 = Ich stimme überhautp nicht zu
+* 1 = Ich stimme überhaupt nicht zu
 * 5 = Stimme voll zu
 
-Die Tabelle stellt eine Übersicht dar, welche Antworten wie oft von den Befragten gewählt wurde
+Die Tabelle stellt eine Übersicht dar, welche Antworten wie oft von den Befragten gewählt wurde. 
 
 | Frage   |  1  |  2  |  3  |  4  |  5  |
 | ------- | --- | --- | --- | --- | --- |
