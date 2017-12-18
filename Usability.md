@@ -81,13 +81,13 @@ Die Tabelle stellt eine Übersicht dar, welche Antworten wie oft von den Befragt
 
 | Frage   |  1  |  2  |  3  |  4  |  5  |
 | ------- | --- | --- | --- | --- | --- |
-|  1.     |  -  |  -  |**2**|**2**|  1  |
-|  2.     |  -  |**2**|  1  |  1  |  1  |
-|  3.     |  -  |  -  |**3**|  2  |  -  |
-|  4.     |**5**|  -  |  -  |  -  |  -  |
-|  5.     |  -  |  -  |**3**|  2  |  -  |
-|  6.     |**2**|**2**|  1  |  -  |  -  |
-|  7.     |  -  |  1  |  1  |  1  |**2**|
-|  8.     |  -  |**4**|  1  |  -  |  -  |
-|  9.     |  -  |  1  |**2**|  1  |  1  |
-| 10.     |**2**|**2**|  -  |  -  |  1  |
+|  1. Ich denke, dass ich das System gerne häufig benutzen würde.    |  -  |  -  |**2**|**2**|  1  |
+|  2. Ich fand das System unnötig komplex.    |  -  |**2**|  1  |  1  |  1  |
+|  3. Ich fand das System einfach zu benutzen    |  -  |  -  |**3**|  2  |  -  |
+|  4. Ich glaube, ich würde die Hilfe einer technisch versierten Person benötigen, um das System benutzen zu können.    |**5**|  -  |  -  |  -  |  -  |
+|  5. Ich fand, die verschiedenen Funktionen in diesem System waren gut integriert.    |  -  |  -  |**3**|  2  |  -  |
+|  6. Ich denke, das System enthielt zu viele Inkonsistenzen.    |**2**|**2**|  1  |  -  |  -  |
+|  7. Ich kann mir vorstellen, dass die meisten Menschen den Umgang mit diesem System sehr schnell lernen.     |  -  |  1  |  1  |  1  |**2**|
+|  8. Ich fand das System sehr umständlich zu nutzen.    |  -  |**4**|  1  |  -  |  -  |
+|  9. Ich fühle mich bei der Benutzung des Systems sehr sicher.    |  -  |  1  |**2**|  1  |  1  |
+| 10. Ich musste eine Menge lernen, bevor ich anfangen konnte das System zu verwenden.    |**2**|**2**|  -  |  -  |  1  |
