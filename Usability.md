@@ -69,3 +69,25 @@ Hast du noch Fragen?
 Wenn nein: dann bitte den Fragebogen ausfüllen  
 
 
+
+## Ergebnis
+
+Die Skala geht von von 1-5 wobei:
+
+* 1 = Ich stimme überhautp nicht zu
+* 5 = Stimme voll zu
+
+Die Tabelle stellt eine Übersicht dar, welche Antworten wie oft von den Befragten gewählt wurde
+
+| Frage   |  1  |  2  |  3  |  4  |  5  |
+| ------- | --- | --- | --- | --- | --- |
+|  1.     |  -  |  -  |**2**|**2**|  1  |
+|  2.     |  -  |**2**|  1  |  1  |  1  |
+|  3.     |  -  |  -  |**3**|  2  |  -  |
+|  4.     |**5**|  -  |  -  |  -  |  -  |
+|  5.     |  -  |  -  |**3**|  2  |  -  |
+|  6.     |**2**|**2**|  1  |  -  |  -  |
+|  7.     |  -  |  1  |  1  |  1  |**2**|
+|  8.     |  -  |**4**|  1  |  -  |  -  |
+|  9.     |  -  |  1  |**2**|  1  |  1  |
+| 10.     |**2**|**2**|  -  |  -  |  1  |
