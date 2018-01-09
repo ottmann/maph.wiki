@@ -97,36 +97,70 @@ Die Tabelle stellt eine Übersicht dar, welche Antworten wie oft von den Befragt
 **Gruppe 1 (2 Personen)**
 
 Anmelden erfolgreich
+
 _Graph:_ Frage: Einheit der Werte (Legende hinzufügen, Einheit auf Achsen!)
+
 Welche Werte, nicht klar
+
 _Graphen:_ Gesamtgraph und Einzelwerte für die beiden Stimmungsabfragen
+
 _Gesamt:_
+
 Design gut, alles lesbar
+
 _Stimmung:_
+
 Bilder auswählen gut, Fragen beantwortet Dropdown: ok
-Antwortmöglichkeiten anpassen an
+
+Antwortmöglichkeiten anpassen an Zeitraum
+
 _Toast:_ Daten wurden verschickt und gespeichert
+
 _Visualisierung:_
+
 Mehr Daten, Legende
-GUI anpassen Wecker.
+
+GUI anpassen 
+
+_Wecker:_
+
 Gut
+
 Toast neben dem Button
+
 Erklärung für den Wecker (man hat doch schon einen Wecker?)
-Zurück-Buttons nicht immer vorhanden Settings:
-Deutsch, Englisch funktioniert noch nicht Musikseite:
-unfertig, nicht ganz klar, wann und warum Musik abgespielt wird Phillips Hue:
+
+Zurück-Buttons nicht immer vorhanden 
+
+_Settings:_
+
+Deutsch, Englisch funktioniert noch nicht 
+
+_Musikseite:_
+
+unfertig, nicht ganz klar, wann und warum Musik abgespielt wird 
+
+_Phillips Hue:_
+
 sehr cool! Evtl Sidemenu Namen umbenennen, nicht Markennamen
+
 _Uhr:_
+
 _Frage:_ werden Schlafbewegungen gemessen?
+
 _Frage:_ warum muss man Essen tracken? Ist es nicht zu viel Aufwand, für den man sich nicht motivieren kann?
-_Alexa:_
+
+_Alexa:_ 
+
 Cooler Test
+
 Gut, dass es zwei Möglichkeiten gibt Notification, dass Test gemacht wurde Feedback zum Testergebnis zu Alexa
-Gesamtkonzept teils nicht ganz klarq
+Gesamtkonzept teils nicht ganz klar
 ￼￼￼￼￼￼￼￼￼￼￼
-** Gruppe 2 (2 Personen) **
+**Gruppe 2 (2 Personen)**
 
 _Anmeldemaske:_
+
 Notwendig, wenn kein Serverabgleich stattfindet? Evtl nur Anmeldecode/-muster
 _Graph:_
 Keine guten Werte/Einheiten
