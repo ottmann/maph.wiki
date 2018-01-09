@@ -157,6 +157,7 @@ Cooler Test
 Gut, dass es zwei Möglichkeiten gibt Notification, dass Test gemacht wurde Feedback zum Testergebnis zu Alexa
 Gesamtkonzept teils nicht ganz klar
 ￼￼￼￼￼￼￼￼￼￼￼
+
 **Gruppe 2 (2 Personen)**
 
 _Anmeldemaske:_
@@ -231,6 +232,7 @@ _Einstellung:_
 
 Wofür ist automatisch Musik abspielen gut?
 ￼￼￼￼￼￼￼￼￼￼￼
+
 **Gruppe 3 (2 Personen)**
 
 _Alexa:_
