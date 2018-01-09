@@ -91,3 +91,97 @@ Die Tabelle stellt eine Übersicht dar, welche Antworten wie oft von den Befragt
 |  8. Ich fand das System sehr umständlich zu nutzen.    |  -  |**4**|  1  |  -  |  -  |
 |  9. Ich fühle mich bei der Benutzung des Systems sehr sicher.    |  -  |  1  |**2**|  1  |  1  |
 | 10. Ich musste eine Menge lernen, bevor ich anfangen konnte das System zu verwenden.    |**2**|**2**|  -  |  -  |  1  |
+
+## Nutzerkommentare
+
+**Gruppe 1 (2 Personen)**
+
+Anmelden erfolgreich
+_Graph:_ Frage: Einheit der Werte (Legende hinzufügen, Einheit auf Achsen!)
+Welche Werte, nicht klar
+_Graphen:_ Gesamtgraph und Einzelwerte für die beiden Stimmungsabfragen
+_Gesamt:_
+Design gut, alles lesbar
+_Stimmung:_
+Bilder auswählen gut, Fragen beantwortet Dropdown: ok
+Antwortmöglichkeiten anpassen an
+_Toast:_ Daten wurden verschickt und gespeichert
+_Visualisierung:_
+Mehr Daten, Legende
+GUI anpassen Wecker.
+Gut
+Toast neben dem Button
+Erklärung für den Wecker (man hat doch schon einen Wecker?)
+Zurück-Buttons nicht immer vorhanden Settings:
+Deutsch, Englisch funktioniert noch nicht Musikseite:
+unfertig, nicht ganz klar, wann und warum Musik abgespielt wird Phillips Hue:
+sehr cool! Evtl Sidemenu Namen umbenennen, nicht Markennamen
+_Uhr:_
+_Frage:_ werden Schlafbewegungen gemessen?
+_Frage:_ warum muss man Essen tracken? Ist es nicht zu viel Aufwand, für den man sich nicht motivieren kann?
+_Alexa:_
+Cooler Test
+Gut, dass es zwei Möglichkeiten gibt Notification, dass Test gemacht wurde Feedback zum Testergebnis zu Alexa
+Gesamtkonzept teils nicht ganz klarq
+￼￼￼￼￼￼￼￼￼￼￼
+** Gruppe 2 (2 Personen) **
+
+_Anmeldemaske:_
+Notwendig, wenn kein Serverabgleich stattfindet? Evtl nur Anmeldecode/-muster
+_Graph:_
+Keine guten Werte/Einheiten
+Deutsche Benennung der Legende
+Einzelne Graphen für Stimmung , Schlaf und ...
+_Sensoren:_ Gut
+Was ist die Aussage, was bedeutet 85%/100% Qualität? Gesamtzustand:
+Wird verstanden als Eingabe für Mood Stimmung:
+Auswahl Emotion
+_Dropdown:_ passt
+Wie oft würdest du das am Tag machen? ~2x, PushNotification als Erinnerung
+Reminder einstellen gewünscht
+Toast beim Abschicken
+Auswertung der letzten Wochen
+Auswertung Vergleich wann ging es besser/schlechter, Rückschlüsse warum
+Bilder cool, random Reihenfolge = gut!
+Lieber verständliche Fragen als wissenschaftlicher Test
+_Uhr:_
+Übersichtlich
+Komponenten noch nicht verbunden
+Selbst Essen hinzufügen! (dazu müssen Kalorien gespeichert werden) War nicht klar, dass Wert X die Mengenangabe für Essen war
+_Hue:_
+_Schreibfehler:_ Stimme, Stimmung
+Verzögerte Reaktion
+Reaktion mit Farben gewünscht, vorgefertigte Profile, die reagieren auf Stimmung
+_Alexa:_
+Gut
+Lampe anpassen wäre cool
+_Reaktion auf Test Gesamt:_
+Auswertung in der App
+Reaktion von Alexa auf Stimmungseingabe Hinweise, wie Leben verbessert werden könnte
+_Einstellung:_
+Wofür ist automatisch Musik abspielen gut?
+￼￼￼￼￼￼￼￼￼￼￼
+**Gruppe 3 (2 Personen)**
+_Alexa:_
+Lauter/leiser machen durch Sprache
+Fragen teils mehrmals
+Keine Reaktion auch auf Zwischenkommentar/Nicht Antwort, Test geht trotzdem weiter
+_Anmeldemaske:_ Ansprechend
+Login/Registrierung falsch
+_Login:_ nur einmal am Start
+Willkommen zurück falsch am Anfang
+Rating Bar lässt sich einstellen Graph:
+Einheit falsch, nicht verständlichàerklären
+Wie werden die berechnet Stimmung:
+Dokumentation aktueller Tag, oder evtl nur Vergleich mit vorherigem
+_Abschicken:_ Toast oder Auswertung, Reaktion auf Wecker:
+Keine Info zum Wecker, was ist das
+Wecker gestellt Toast zu lange, verdeckt Button
+Überwachung Schlafphasen/wie schnell jemand einschläft? Evtl mit Accelerometer
+_Musik:_
+Kein Zurückbutton
+Wann wird Musik abgespielt?
+_Hue:_
+Presets (Ruhig, Arbeitsatmosphäre) Automatische Anpassung an Stimmung? Ja
+_Einstellungen:_ Automatische Musik erklären
+Deutsch/Englisch gehen gleichzeitig
