@@ -162,60 +162,125 @@ Gesamtkonzept teils nicht ganz klar
 _Anmeldemaske:_
 
 Notwendig, wenn kein Serverabgleich stattfindet? Evtl nur Anmeldecode/-muster
+
 _Graph:_
+
 Keine guten Werte/Einheiten
+
 Deutsche Benennung der Legende
+
 Einzelne Graphen für Stimmung , Schlaf und ...
+
 _Sensoren:_ Gut
-Was ist die Aussage, was bedeutet 85%/100% Qualität? Gesamtzustand:
-Wird verstanden als Eingabe für Mood Stimmung:
+
+Was ist die Aussage, was bedeutet 85%/100% Qualität?
+
+_Gesamtzustand:_
+
+Wird verstanden als Eingabe für Mood 
+
+_Stimmung:_
+
 Auswahl Emotion
+
 _Dropdown:_ passt
+
 Wie oft würdest du das am Tag machen? ~2x, PushNotification als Erinnerung
+
 Reminder einstellen gewünscht
+
 Toast beim Abschicken
+
 Auswertung der letzten Wochen
+
 Auswertung Vergleich wann ging es besser/schlechter, Rückschlüsse warum
+
 Bilder cool, random Reihenfolge = gut!
+
 Lieber verständliche Fragen als wissenschaftlicher Test
+
 _Uhr:_
+
 Übersichtlich
+
 Komponenten noch nicht verbunden
+
 Selbst Essen hinzufügen! (dazu müssen Kalorien gespeichert werden) War nicht klar, dass Wert X die Mengenangabe für Essen war
+
 _Hue:_
+
 _Schreibfehler:_ Stimme, Stimmung
+
 Verzögerte Reaktion
+
 Reaktion mit Farben gewünscht, vorgefertigte Profile, die reagieren auf Stimmung
+
 _Alexa:_
+
 Gut
+
 Lampe anpassen wäre cool
+
 _Reaktion auf Test Gesamt:_
+
 Auswertung in der App
+
 Reaktion von Alexa auf Stimmungseingabe Hinweise, wie Leben verbessert werden könnte
+
 _Einstellung:_
+
 Wofür ist automatisch Musik abspielen gut?
 ￼￼￼￼￼￼￼￼￼￼￼
 **Gruppe 3 (2 Personen)**
+
 _Alexa:_
+
 Lauter/leiser machen durch Sprache
-Fragen teils mehrmals
+
+Fragen teils mehrmals/sehr ähnlich
+
 Keine Reaktion auch auf Zwischenkommentar/Nicht Antwort, Test geht trotzdem weiter
+ 
 _Anmeldemaske:_ Ansprechend
+
 Login/Registrierung falsch
+
 _Login:_ nur einmal am Start
+
 Willkommen zurück falsch am Anfang
-Rating Bar lässt sich einstellen Graph:
-Einheit falsch, nicht verständlichàerklären
-Wie werden die berechnet Stimmung:
+
+Rating Bar lässt sich einstellen 
+
+_Graph:_
+
+Einheit falsch, nicht verständlich erklären
+
+Wie werden die berechnet 
+
+_Stimmung:_
+
 Dokumentation aktueller Tag, oder evtl nur Vergleich mit vorherigem
+
 _Abschicken:_ Toast oder Auswertung, Reaktion auf Wecker:
+
 Keine Info zum Wecker, was ist das
+
 Wecker gestellt Toast zu lange, verdeckt Button
+
 Überwachung Schlafphasen/wie schnell jemand einschläft? Evtl mit Accelerometer
+
 _Musik:_
+
 Kein Zurückbutton
+
 Wann wird Musik abgespielt?
+
 _Hue:_
+
 Presets (Ruhig, Arbeitsatmosphäre) Automatische Anpassung an Stimmung? Ja
-_Einstellungen:_ Automatische Musik erklären
+
+_Einstellungen:_ 
+
+Automatische Musik erklären
+
 Deutsch/Englisch gehen gleichzeitig
