@@ -37,11 +37,20 @@ Kommunikation der Komponenten
 - tp-link Smart Wi-Fi Plug
 
 ### Script
-User: Alexa, öffne Happy Home.
-Alexa: Hi schön, dass du zuhause bist. Wie geht es dir heute?
-User: Nicht so gut.
-Alexa: Ok, dann lass mich dein Zuhause perfekt für dich einrichten, damit du dich wohl fühlen kannst.
-User: Danke Alexa
+User:  Alexa, öffne meine Stimmung.  
+Alexa: Hallo! Schön dass du da bist! Willst du mit deinem Stimmungstest beginnen?  
+User:  Ja
+Alexa: OK. Ich stelle dir nun 5 Fragen zu deiner heutigen Stimmung. Wie häufig warst du heute froh und guter Laune?  
+User:  Immer wieder.
+Alexa: Ok. Wie häufig hast du dich heute ruhig und entspannt gefühlt?
+User:  Mehr als den halben Tag. 
+Alexa: Wie häufig hast du dich heute energisch und aktiv gefühlt?
+User:  Zu keinem Zeitpunkt. 
+Alexa: Ok. Wie häufig hast du dich frisch und ausgeruht gefühlt?
+User:  Manchmal.
+Alexa: Wie häufig hast du dich heute für Dinge interessiert?
+User:  Fast immer.
+Alexa: Ok. Dein Ergebnis spricht für ein gutes Wohlbefinden. Danke für deine Zeit! Schau morgen wieder vorbei!
 
 ### Samsung Gear Fit 2
 - Smartwatch, die viele praktische Eigenschaften in einem kompakten Gerät vereint. Integrierter Schrittzähler, Puls-, Distanz- und Geschwindigkeitsmesser, optische Herzfrequenzmessung.
