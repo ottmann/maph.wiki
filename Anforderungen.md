@@ -70,6 +70,9 @@ Amazon Echo Dot ist auf amazon.de verfügbar: [Echo Dot (2. Generation)](https:/
 - Zugriff auf die S Health Daten http://developer.samsung.com/health
 ![Datenzugriff](Android_SDK.jpg)
 ## <a name="Technologie"></a> 2.4 Technologie: Funktionsfähigkeit der Komponenten, „Hello-World“
+### Alexa Skill Hallo Welt
+
+
 ### Samsung Gear Fit 2
 - Endgerät - Samsung Galaxy S6
 - Android Version - 6.0, Marshmallow, API 23
