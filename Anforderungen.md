@@ -28,11 +28,21 @@
 ## <a name="Systemüberblick"></a> 2.3 Systemüberblick: Komponenten, Architektur, Software-Code-Design
 
 ### Alexa
-Alexa ist der cloudbasierte Sprachdienst von Amazon, verfügbar für uns über den Amazon Echo Dot (2. Generation). Mit Alexa können wir ein natürliches Spracherlebnisse für die Kunden entwickeln und ihnen eine Unterstützung für ihr Heim ermöglichen. Die Nutzer können einen Depressionstest mit Alexa machen um sich Rückmeldung zu ihrem Zustand und einer möglichen Depression zu bekommen. Sollte eine mögliche Depression bestehen weißt Alexa darauf hin sich professionelle Hilfe zu suchen. 
+<img src="echoDot.jpg" width="300" height="300">
 
-Alexa ist ein Sprachservice, der auf Geräten dem Echo Dot verfügbar ist. Alexa bietet Nutzern über Skills Zugang zu vielen Anwendungen. In unserem Fall wird der Skill "Meine Stimmung" entwickelt, welche mit dem Nutzer einen Depressionstest durchführt. Die Ergebnisse werden in der DynamoDB von AWS Amazon gespeichert. Für den Kunden wird ein Mittelwert über alle Antworten gebildet, die der Kunde über Wochen gegeben hat. Je länger der Nutzer den Skill verwendet, desto besser ist die Aussagekraft des Ergebnisses. 
+Alexa ist der cloudbasierte Sprachdienst von Amazon, verfügbar für uns über den Amazon Echo Dot (2. Generation). Mit Alexa können wir ein natürliches Spracherlebnisse für die Kunden entwickeln und ihnen eine Unterstützung für ihr Heim ermöglichen. Die Nutzer können einen Depressionstest mit Alexa machen um sich Rückmeldung zu ihrem Zustand und einer möglichen Depression zu bekommen. Sollte eine mögliche Depression bestehen weißt Alexa darauf hin sich professionelle Hilfe zu suchen.
 
-Der Amazon Echo Dot kann zusätzlich auch als Bluetooth Speaker verwendet werden. 
+Alexa ist ein Sprachservice, der auf Geräten, wie dem Echo Dot verfügbar ist. Alexa bietet Nutzern über Skills Zugang zu vielen Anwendungen. In unserem Fall wird der Skill "Meine Stimmung" entwickelt, welche mit dem Nutzer einen Depressionstest durchführt. Die Ergebnisse werden in der DynamoDB von AWS Amazon gespeichert. Für den Kunden wird ein Mittelwert über alle Antworten gebildet, die der Kunde über Wochen gegeben hat. Je länger der Nutzer den Skill verwendet, desto besser ist die Aussagekraft des Ergebnisses.
+
+Eine Übersicht über die Entwicklung für das Alexa Skills Kit ist hier zu finden: [Alexa Skills Kit in Deutschland](https://developer.amazon.com/de/alexa-skills-kit)
+
+Die Dokumentation zum Entwickeln für das Alexa Skills Kit ist hier zu finden: [Alexa Skills Kit](https://developer.amazon.com/de/docs/ask-overviews/build-skills-with-the-alexa-skills-kit.html)
+
+Der Amazon Echo Dot kann zusätzlich auch als Bluetooth Speaker verwendet werden.
+
+Amazon Echo Dot ist auf amazon.de verfügbar: [Echo Dot (2. Generation)](https://www.amazon.de/Amazon-Echo-Dot-Generation-Wei%C3%9F/dp/B01DFKC22A/ref=sr_1_1?ie=UTF8&qid=1516016638&sr=8-1&keywords=echo+dot)
+
+
 
 
 ### Script
@@ -43,7 +53,7 @@ Der Amazon Echo Dot kann zusätzlich auch als Bluetooth Speaker verwendet werden
 * Alexa: OK. Ich stelle dir nun 5 Fragen zu deiner heutigen Stimmung. Wie häufig warst du heute froh und guter Laune?  
 * User:  Immer wieder.  
 * Alexa: Ok. Wie häufig hast du dich heute ruhig und entspannt gefühlt?  
-* User:  Mehr als den halben Tag. 
+* User:  Mehr als den halben Tag.
 * Alexa: Wie häufig hast du dich heute energisch und aktiv gefühlt?  
 * User:  Zu keinem Zeitpunkt.  
 * Alexa: Ok. Wie häufig hast du dich frisch und ausgeruht gefühlt?  
