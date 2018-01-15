@@ -28,7 +28,7 @@
 ## <a name="Systemüberblick"></a> 2.3 Systemüberblick: Komponenten, Architektur, Software-Code-Design
 
 #### Alexa Entwicklung
-<img src="echoDot.jpg" width="300" height="300">
+<img src="AlexaechoDot.jpg" width="300" height="300">
 
 Alexa ist der cloudbasierte Sprachdienst von Amazon, verfügbar für uns über den Amazon Echo Dot (2. Generation). Mit Alexa können wir ein natürliches Spracherlebnisse für die Kunden entwickeln und ihnen eine Unterstützung für ihr Heim ermöglichen. Die Nutzer können einen Depressionstest mit Alexa machen um sich Rückmeldung zu ihrem Zustand und einer möglichen Depression zu bekommen. Sollte eine mögliche Depression bestehen weißt Alexa darauf hin sich professionelle Hilfe zu suchen.
 
@@ -44,7 +44,7 @@ Amazon Echo Dot ist auf amazon.de verfügbar: [Echo Dot (2. Generation)](https:/
 
 
 
-#### Planung der User Interaktion mit Alexa 
+#### Planung der User Interaktion mit Alexa
 
 * User:  Alexa, öffne meine Stimmung.  
 * Alexa: Hallo! Schön dass du da bist! Willst du mit deinem Stimmungstest beginnen?  
@@ -71,6 +71,16 @@ Amazon Echo Dot ist auf amazon.de verfügbar: [Echo Dot (2. Generation)](https:/
 ![Datenzugriff](Android_SDK.jpg)
 ## <a name="Technologie"></a> 2.4 Technologie: Funktionsfähigkeit der Komponenten, „Hello-World“
 ### Alexa Skill Hallo Welt
+Entwicklung einer Hello-World Anwendung für Alexa
+#### Entwicklung eines Interaction Models für den Alexa Skill
+![Alexa Interaction Model](AlexaInteractionModel.png)
+
+#### Entwicklung einer Lambda Funktion in der AWS Management Console
+![Alexa Lambda](AlexaLambda.png)
+
+#### Testen der Hallo Welt Anwendung über den Simulator
+![AlexaSimulator](AlexaSimulator.png)
+
 
 
 ### Samsung Gear Fit 2
