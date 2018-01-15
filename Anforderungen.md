@@ -26,8 +26,7 @@
 ![Risiko](risiko.png)
 
 ## <a name="Systemüberblick"></a> 2.3 Systemüberblick: Komponenten, Architektur, Software-Code-Design
-Wo liegen die Daten  
-Kommunikation der Komponenten  
+
 ### Alexa
 Alexa ist der cloudbasierte Sprachdienst von Amazon, verfügbar für uns über den Amazon Echo Dot (2. Generation). Mit Alexa können wir ein natürliches Spracherlebnisse für die Kunden entwickeln und ihnen eine Unterstützung für ihr Heim ermöglichen. Die Nutzer können einen Depressionstest mit Alexa machen um sich Rückmeldung zu ihrem Zustand und einer möglichen Depression zu bekommen. Sollte eine mögliche Depression bestehen weißt Alexa darauf hin sich professionelle Hilfe zu suchen. 
 
