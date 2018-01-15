@@ -29,12 +29,11 @@
 Wo liegen die Daten  
 Kommunikation der Komponenten  
 ### Alexa
-- Trigger Alexa through prerecorded audio: [AlexaAndroid](https://github.com/willblaschko/AlexaAndroid)  
+Alexa ist der cloudbasierte Sprachdienst von Amazon, verfügbar für uns über den Amazon Echo Dot (2. Generation). Mit Alexa können wir ein natürliches Spracherlebnisse für die Kunden entwickeln und ihnen eine Unterstützung für ihr Heim ermöglichen. Die Nutzer können einen Depressionstest mit Alexa machen um sich Rückmeldung zu ihrem Zustand und einer möglichen Depression zu bekommen. Sollte eine mögliche Depression bestehen weißt Alexa darauf hin sich professionelle Hilfe zu suchen. Alexa ist ein Sprachservice, der auf Geräten dem Echo Dot verfügbar ist. Alexa bietet Nutzern über Skills Zugang zu vielen Anwendungen. In unserem Fall wird der Skill "Meine Stimmung" entwickelt, welche mit dem Nutzer einen Depressionstest durchführt. Die Ergebnisse werden in der DynamoDB von AWS Amazon gespeichert. Für den Kunden wird ein Mittelwert über alle Antworten gebildet, die der Kunde über Wochen gegeben hat. Je länger der Nutzer den Skill verwendet, desto besser ist die Aussagekraft des Ergebnisses. 
+
+
 - echo as a Bluetooth speaker: [Amazon Echo Voice Notifications](https://community.smartthings.com/t/amazon-echo-does-voice-notifications/34008)  
-- [Sample App for Alexa Voice Library](https://play.google.com/store/apps/details?id=com.willblaschko.android.alexavoicelibrary&hl=en)  
-- askAlexa
-- https://www.openhab.org/
-- tp-link Smart Wi-Fi Plug
+
 
 ### Script
 * User:  Alexa, öffne meine Stimmung.  
