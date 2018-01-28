@@ -286,3 +286,15 @@ _Einstellungen:_
 Automatische Musik erklären
 
 Deutsch/Englisch gehen gleichzeitig
+
+## Verbesserungen aufgrund des Feedbacks
+
+Die folgenden Verbesserungen wurden aufgrund der Kommentare während des Usabilitytests vorgenommen: 
+* _Graphen:_ Den Graphen wurde eine Legende hinzugefügt und die Werte auf den Achsen vereinheitlicht
+* _Stimmungsermittlung:_ Statt Dropdowns Eingabe über Smiley Rating Bars, beim Abschicken wird dem Nutzer eine Nachricht über erfolgreiches Speichern auf dem Bildschirm angezeigt
+* _Wecker:_ Der Schlafphasenwecker wurde komplett überarbeitet und Erklärungen hinzugefügt
+* _Zurück-Buttons:_ Jetzt in jeder View verfügbar
+* _Sprache:_ Wechsel deutsch/englisch möglich
+* _Menü:_ Statt der Eigennamen der Geräte wird jetzt der Gerätetyp benannt
+* _Anmeldemaske:_ Wird nicht mehr jedes Mal angezeigt
+* _Graphen:_ Einzelne Graphen für Schlaf und Stimmung
