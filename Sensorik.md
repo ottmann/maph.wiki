@@ -8,7 +8,7 @@
 [3.4 Machine Learning oder mobile App Analytics](#Machine)
 
 
-## <a name="Vitaldaten"></a> 3.1 Vitaldaten-Sensorik, Umgebungssensorik
+## <a name="Vitaldaten"></a> 3.1 Vitaldaten-Sensorik, 
 Samsung Android SDK
 
 - Erlaubt Datenaustausch zwischen Partner-App (eigeger App) und Samsung Health
