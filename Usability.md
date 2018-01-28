@@ -298,3 +298,7 @@ Die folgenden Verbesserungen wurden aufgrund der Kommentare während des Usabili
 * _Menü:_ Statt der Eigennamen der Geräte wird jetzt der Gerätetyp benannt
 * _Anmeldemaske:_ Wird nicht mehr jedes Mal angezeigt
 * _Graphen:_ Einzelne Graphen für Schlaf und Stimmung
+* _WLAN:_ Erkennung HeimWLAN
+* Erklärung Gesamtzustand
+* Musik über Bluetooth
+* Datenbank
