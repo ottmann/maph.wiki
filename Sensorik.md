@@ -1,5 +1,5 @@
 ## Inhaltsverzeichnis
-[3.1 Vitaldaten-Sensorik, Umgebungssensorik](#Vitaldaten)
+[3.1 Vitaldaten-Sensorik](#Vitaldaten)
 
 [3.2 Interfaces](#Interfaces)
 
