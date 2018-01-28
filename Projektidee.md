@@ -70,7 +70,7 @@ Zusätzlich zu der besseren Laune ist der Tag für Herr Mustermann produktiver u
 Anna: Smartwatch  
 Doreen: Alexa  
 Elisabeth: Android  
-Jens: Arduino  
+Jens: Philips Hue  
 Miriam: Sensoren  
 
 ## <a name="Technologie"></a> 1.5 Technologie-Planung
