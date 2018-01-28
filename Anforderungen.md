@@ -71,29 +71,34 @@ Amazon Echo Dot ist auf amazon.de verfügbar: [Echo Dot (2. Generation)](https:/
   ![Datenzugriff](Android_SDK.jpg)
 ### Philips Hue
 
-Die Philips Hue ist ein smartes Lichtsystem, welches zentral über eine App gesteuert werden kann. Zusätzlich wird für dieses System unterschiedliche Typen von Lampen bzw. Leuchtmittel angeboten. Die LED-Birnen können hierbei mit jeder beliebigen Lampe (E27 und E14 Fassung) verwendet werden. Es wird zwischen drei Arten von LED Birnen unterschieden [1]:
+Die Philips Hue ist ein smartes Lichtsystem, welches zentral über eine App gesteuert werden kann. Zusätzlich wird für dieses System unterschiedliche Typen von Lampen bzw. Leuchtmittel angeboten. Die LED-Birnen können hierbei mit jeder beliebigen Lampe (E27 und E14 Fassung) verwendet werden. Es wird zwischen drei Arten von LED Birnen unterschieden [[1]]:
 
 * *Hue White* : Die Hue White Lampe hat ein warmweißes Licht, welches sich dimmbar ist.
 * *Hue White Ambience*:  Die Hue White Ambience Lampe ist ebenfalls dimmbar, deckt jedoch ein größeres Lichtsepktrum ab. So kann die Lichttemperatur der Lampe von Warmweiß bis Tageslichtweiß stufenlos eingestellt werden.
 * *Hue White and color ambience*: Die Hue White and color ambience bietet zusätzlich noch 16 Millionen Farben an sowie verschiedenen Funktionen, wie eine automatische Lichtsteuerung durch Musik. 
 
-Neben den unterschiedlichen Leuchtmitteln setzt Philips auf eine volle Integration des Lichtsystems in eine Smart Home Umgebung. So besteht die Möglichkeit die Hue Lampen für Amazons Alexa zu steuern oder in das Apple Homekit zu integrieren. [2]
+Neben den unterschiedlichen Leuchtmitteln setzt Philips auf eine volle Integration des Lichtsystems in eine Smart Home Umgebung. So besteht die Möglichkeit die Hue Lampen für Amazons Alexa zu steuern oder in das Apple Homekit zu integrieren. [[2]]
 
-Im Rahmen dieses Projektes wurde sich dazu entschieden, Hue White Ambience Lampen zu nehmen. Durch die unterschiedlichen Lichttemperaturen kann die Stimmung einer Person direkt und aktiv beeinflusst werden. Zusätzlich kombiniert die Lampe durch das Lichtspektrum verschiedene Funktionen, welche nützlich für die Stimmung einer Person sind. So kann die Hue White Ambience Lampe beispielsweise als Unterstützung für den Start in den Tag durch die Sonnenaufgangsfunktion genutzt werden. [3]
+Im Rahmen dieses Projektes wurde sich dazu entschieden, Hue White Ambience Lampen zu nehmen. Durch die unterschiedlichen Lichttemperaturen kann die Stimmung einer Person direkt und aktiv beeinflusst werden. Zusätzlich kombiniert die Lampe durch das Lichtspektrum verschiedene Funktionen, welche nützlich für die Stimmung einer Person sind. So kann die Hue White Ambience Lampe beispielsweise als Unterstützung für den Start in den Tag durch die Sonnenaufgangsfunktion genutzt werden. [[3]]
 
-![Übersicht der genutzten Produkte (von links nach rechts): Hue Bridge, 2x Hue White Ambienence Lampe, Hue Fernbedinung [5]](philipshue.png)
+![Übersicht der genutzten Produkte (von links nach rechts): Hue Bridge, 2x Hue White Ambienence Lampe, Hue Fernbedinung [[4]]](philipshue.png)
 
 Für die Steuerung der Lampen bietet Philips eine App an. Zustzälich gibt es eine Fernbedienung, welche grundlegende Funktionen wie Dimmen, An, Aus und das Wechseln zwischen Szenen erlaubt. Szenen sind hierbei vordefinierte Lichtstimmungen, welche durch Philips festgelegt wurden. Die Fernbedienung dient zusätzlich als Ersatz für einen Lichtschalter und bringt aus diesem Grund auch eine magnetische Wandhalterung mit sich. Über die App können die Lampen manuell oder über die Szenen gesteuert werden. Zusätzlich wird die Möglichkeit verschiedene Timer einzustellen, beispielsweise für das Einschlafen oder Aufwachen.
 
-Darüber hinaus bietet Philips eine API zur Steuerung der Lampen [4] und einen passenden Android SDK hierfür an. In unserem Produkt können die vorhandenen Lampen manuell gesteuert werden. Zusätzlich gibt es eine automatische Steuerung der Lampen. Bei der automatischen Steuerung werden auf Basis von Lichthelligkeits- und Lichttemperaturmessenwerten die Lampen auf die perfekte Lichteinstellung eingestellt. Die Messerwerte werden durch ein Arduino Modul erhoben. 
-
-#### Quellen:
+Darüber hinaus bietet Philips eine API zur Steuerung der Lampen [[5]] und einen passenden Android SDK hierfür an. In unserem Produkt können die vorhandenen Lampen manuell gesteuert werden. Zusätzlich gibt es eine automatische Steuerung der Lampen. Bei der automatischen Steuerung werden auf Basis von Lichthelligkeits- und Lichttemperaturmessenwerten die Lampen auf die perfekte Lichteinstellung eingestellt. Die Messerwerte werden durch ein Arduino Modul erhoben. 
 
 [1]: https://www2.meethue.com/de-de/produkte.starter-kits	"Hue Produkte (letzter Zugriff: 28.01.2018)"
 [2]: https://www2.meethue.com/de-de/friends-of-hue	"Friends of Hue (letzter Zugriff: 28.01.2018)"
 [3]: https://www2.meethue.com/de-de/p/hue-white-ambiance-doppelpack-e27/8718696729083	"Hue White ambiance (letzter Zugriff: 28.01.2018)"
-[4]: https://www.developers.meethue.com/philips-hue-api	"Philips hue api (letzter Zugriff: 28.01.2018)"
-[5]: https://www.stuff.tv/philips/hue/review	"Philips Hue review (letzter Zugriff: 28.01.2018)"
+[4]: https://www.stuff.tv/philips/hue/review	"Philips Hue review (letzter Zugriff: 28.01.2018)"
+[5]: https://www.developers.meethue.com/philips-hue-api	"Philips hue api (letzter Zugriff: 28.01.2018)"
+
+### Quellen:
+* [[1]] [Hue Produkte (letzter Zugriff: 28.01.2018)](https://www2.meethue.com/de-de/produkte.starter-kits)
+* [[2]] [Friends of Hue (letzter Zugriff: 28.01.2018)](https://www2.meethue.com/de-de/friends-of-hue)
+* [[3]] [Hue White ambiance (letzter Zugriff: 28.01.2018)](https://www2.meethue.com/de-de/p/hue-white-ambiance-doppelpack-e27/8718696729083)
+* [[4]] [Philips Hue review (letzter Zugriff: 28.01.2018)](https://www.stuff.tv/philips/hue/review)
+* [[5]] [Philips hue api (letzter Zugriff: 28.01.2018)](https://www.developers.meethue.com/philips-hue-api)
 
 ## <a name="Technologie"></a> 2.4 Technologie: Funktionsfähigkeit der Komponenten, „Hello-World“
 
