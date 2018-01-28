@@ -82,6 +82,7 @@ Neben den unterschiedlichen Leuchtmitteln setzt Philips auf eine volle Integrati
 Im Rahmen dieses Projektes wurde sich dazu entschieden, Hue White Ambience Lampen zu nehmen. Durch die unterschiedlichen Lichttemperaturen kann die Stimmung einer Person direkt und aktiv beeinflusst werden. Zusätzlich kombiniert die Lampe durch das Lichtspektrum verschiedene Funktionen, welche nützlich für die Stimmung einer Person sind. So kann die Hue White Ambience Lampe beispielsweise als Unterstützung für den Start in den Tag durch die Sonnenaufgangsfunktion genutzt werden. [[3]]
 
 ![Übersicht der genutzten Produkte (von links nach rechts): Hue Bridge, 2x Hue White Ambienence Lampe, Hue Fernbedinung [[4]]](philipshue.png)
+*Übersicht der genutzten Produkte (von links nach rechts): Hue Bridge, 2x Hue White Ambienence Lampe, Hue Fernbedinung [[4]]*
 
 Für die Steuerung der Lampen bietet Philips eine App an. Zustzälich gibt es eine Fernbedienung, welche grundlegende Funktionen wie Dimmen, An, Aus und das Wechseln zwischen Szenen erlaubt. Szenen sind hierbei vordefinierte Lichtstimmungen, welche durch Philips festgelegt wurden. Die Fernbedienung dient zusätzlich als Ersatz für einen Lichtschalter und bringt aus diesem Grund auch eine magnetische Wandhalterung mit sich. Über die App können die Lampen manuell oder über die Szenen gesteuert werden. Zusätzlich wird die Möglichkeit verschiedene Timer einzustellen, beispielsweise für das Einschlafen oder Aufwachen.
 
