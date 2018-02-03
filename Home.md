@@ -2,7 +2,8 @@ Dokumentation Mobile Applications for Public Health
 
 1. [Projektidee](Projektidee)
 2. [Anforderungen und Risiken](Anforderungen)
-3. [Sensorik, Interfaces, Security, Analytics](Sensorik)
-4. [Usability Test](Usability)
-5. [Business Model Canvas](Business)
+3. [Sensorik Arduino](Sensorik Arduino)
+4. [Sensorik Samsung Gear, Interfaces, Security, Analytics](Sensorik Samsung Gear)
+5. [Usability Test](Usability)
+6. [Business Model Canvas](Business)
 
