@@ -5,7 +5,7 @@ Dokumentation Mobile Applications for Public Health
 3. [Sensorik Arduino](3.Sensorik%20Arduino)
 4. [Sensorik Samsung Gear](4.Sensorik%20Samsung%20Gear)
 5. [Interfaces](5.Interfaces)
-6. [Security und Analytics](6.Sicherheit%20und%20Datenschutz)
+6. [Security und Analytics](6.Sicherheit,%20Datenschutz%20Machine%20Learning)
 7. [Usability Test](7.Usability)
 8. [Business Model Canvas](8.Business%20Model%20Canvas)
 9. [Poster](9.Poster)
